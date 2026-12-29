@@ -27,3 +27,8 @@
 
 .vscode/
 /game/stand_custom/
+
+/StoryDesk/backups/
+/StoryDesk/sdk.txt
+/StoryDesk/last-lint.txt
+/StoryDesk/__pycache__/

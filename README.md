@@ -8,6 +8,12 @@
 
 这是一套适合写同人剧情、抽象剧情的 Ren’Py 视觉小说模板。项目提供界面和简短的开场示例，不包含原作完整剧情。
 
+## renpy 剧情编辑器（Windows）
+
+双击根目录的 **剧情编辑器.cmd**，在本机浏览器中修改台词、分支和角色站位。保存前会运行 Ren’Py Lint，并备份原脚本。需要 Python 3.10+ 和 Ren’Py 8 SDK。
+
+[使用说明](StoryDesk/使用说明.md) · [已有旧版模板？单独下载编辑器](https://github.com/junxiang255/RenPy-CafeStella-Template/releases/tag/editor-v1.0.0)
+
 ## 开始使用
 
 1. 点击 **Code → Download ZIP**，解压整个项目。
